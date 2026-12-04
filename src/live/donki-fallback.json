@@ -1,6 +1,6 @@
 {
  "source": "bundled",
- "fetchedAt": "2026-12-04T07:58:17.317Z",
+ "fetchedAt": "2026-12-04T20:54:37.531Z",
  "rangeStart": "2026-11-04",
  "rangeEnd": "2026-12-04",
  "records": [
@@ -1018,6 +1018,13 @@
    "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/49909/-1",
    "speed": 290,
    "cls": "S"
+  },
+  {
+   "id": "2026-12-03T14:55:00-IPS-001",
+   "kind": "ips",
+   "time": "2026-12-03T14:55Z",
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/IPS/49915/-1",
+   "location": "Earth"
   }
  ],
  "failed": [
