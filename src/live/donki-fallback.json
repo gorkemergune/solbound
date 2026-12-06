@@ -1,6 +1,6 @@
 {
  "source": "bundled",
- "fetchedAt": "2026-12-06T07:39:34.402Z",
+ "fetchedAt": "2026-12-06T20:35:55.372Z",
  "rangeStart": "2026-11-06",
  "rangeEnd": "2026-12-06",
  "records": [
@@ -1027,8 +1027,36 @@
    "kind": "cme",
    "time": "2026-12-06T00:00Z",
    "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/49934/-1",
-   "speed": 745,
-   "cls": "C"
+   "speed": 789,
+   "cls": "C",
+   "arrivalMars": "2026-12-10T10:00Z",
+   "glancingMars": false,
+   "arrivalEarth": "2026-12-09T06:00Z",
+   "glancingEarth": true
+  },
+  {
+   "id": "2026-12-06T11:48:00-CME-001",
+   "kind": "cme",
+   "time": "2026-12-06T11:48Z",
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/49939/-1",
+   "speed": 418,
+   "cls": "S"
+  },
+  {
+   "id": "2026-12-06T12:00:00-CME-001",
+   "kind": "cme",
+   "time": "2026-12-06T12:00Z",
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/49944/-1",
+   "speed": 481,
+   "cls": "S"
+  },
+  {
+   "id": "2026-12-06T18:38:00-CME-001",
+   "kind": "cme",
+   "time": "2026-12-06T18:38Z",
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/49947/-1",
+   "speed": 278,
+   "cls": "S"
   }
  ],
  "failed": [
