@@ -1,6 +1,6 @@
 {
  "source": "bundled",
- "fetchedAt": "2026-12-13T04:32:06.670Z",
+ "fetchedAt": "2026-12-13T21:44:10.622Z",
  "rangeStart": "2026-11-13",
  "rangeEnd": "2026-12-13",
  "records": [
@@ -974,6 +974,14 @@
    "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/49996/-1",
    "speed": 603,
    "cls": "C"
+  },
+  {
+   "id": "2026-12-13T12:00:00-CME-001",
+   "kind": "cme",
+   "time": "2026-12-13T12:00Z",
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/50000/-1",
+   "speed": 317,
+   "cls": "S"
   }
  ],
  "failed": [
