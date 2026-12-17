@@ -1,6 +1,6 @@
 {
  "source": "bundled",
- "fetchedAt": "2026-12-17T05:57:41.631Z",
+ "fetchedAt": "2026-12-17T13:12:35.852Z",
  "rangeStart": "2026-11-17",
  "rangeEnd": "2026-12-17",
  "records": [
@@ -927,6 +927,16 @@
    "time": "2026-12-16T08:00Z",
    "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/IPS/50043/-1",
    "location": "STEREO A"
+  },
+  {
+   "id": "2026-12-17T02:53:00-CME-001",
+   "kind": "cme",
+   "time": "2026-12-17T02:53Z",
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/50046/-1",
+   "speed": 390,
+   "cls": "S",
+   "arrivalEarth": "2026-12-20T10:00Z",
+   "glancingEarth": false
   }
  ],
  "failed": [
