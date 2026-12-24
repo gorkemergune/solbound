@@ -1,6 +1,6 @@
 {
  "source": "bundled",
- "fetchedAt": "2026-12-24T13:58:03.705Z",
+ "fetchedAt": "2026-12-24T22:58:56.886Z",
  "rangeStart": "2026-11-24",
  "rangeEnd": "2026-12-24",
  "records": [
@@ -987,11 +987,67 @@
    "cls": "C"
   },
   {
+   "id": "2026-12-23T23:12:00-CME-001",
+   "kind": "cme",
+   "time": "2026-12-23T23:12Z",
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/50159/-1",
+   "speed": 398,
+   "cls": "S"
+  },
+  {
    "id": "2026-12-24T03:00:00-GST-001",
    "kind": "gst",
    "time": "2026-12-24T03:00Z",
    "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/GST/50152/-1",
    "cls": "Kp 5.67"
+  },
+  {
+   "id": "2026-12-24T05:12:00-CME-001",
+   "kind": "cme",
+   "time": "2026-12-24T05:12Z",
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/50155/-1",
+   "speed": 1305,
+   "cls": "O"
+  },
+  {
+   "id": "2026-12-24T05:24:00-CME-001",
+   "kind": "cme",
+   "time": "2026-12-24T05:24Z",
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/50164/-1",
+   "speed": 634,
+   "cls": "C"
+  },
+  {
+   "id": "2026-12-24T08:24:00-CME-001",
+   "kind": "cme",
+   "time": "2026-12-24T08:24Z",
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/50166/-1",
+   "speed": 760,
+   "cls": "C"
+  },
+  {
+   "id": "2026-12-24T09:00:00-CME-001",
+   "kind": "cme",
+   "time": "2026-12-24T09:00Z",
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/50168/-1",
+   "speed": 343,
+   "cls": "S"
+  },
+  {
+   "id": "2026-12-24T13:26:00-CME-001",
+   "kind": "cme",
+   "time": "2026-12-24T13:26Z",
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/50171/-1",
+   "speed": 374,
+   "cls": "S"
+  },
+  {
+   "id": "2026-12-24T15:36:00-CME-001",
+   "kind": "cme",
+   "time": "2026-12-24T15:36Z",
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/50178/-1",
+   "speed": 446,
+   "cls": "S"
   }
  ],
  "failed": [
