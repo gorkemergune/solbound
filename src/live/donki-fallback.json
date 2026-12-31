@@ -1,6 +1,6 @@
 {
  "source": "bundled",
- "fetchedAt": "2026-12-31T06:31:02.765Z",
+ "fetchedAt": "2026-12-31T19:53:57.552Z",
  "rangeStart": "2026-12-01",
  "rangeEnd": "2026-12-31",
  "records": [
@@ -961,6 +961,14 @@
    "cls": "S",
    "arrivalEarth": "2027-01-03T22:00Z",
    "glancingEarth": true
+  },
+  {
+   "id": "2026-12-31T05:12:00-CME-001",
+   "kind": "cme",
+   "time": "2026-12-31T05:12Z",
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/50289/-1",
+   "speed": 308,
+   "cls": "S"
   }
  ],
  "failed": [
